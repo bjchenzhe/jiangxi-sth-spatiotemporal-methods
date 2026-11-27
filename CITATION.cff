@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this methodological code, please cite the associated manuscript."
+title: "Methodological Reference Code: Spatiotemporal Evolution, Residual Hotspots, and Environmental-Modeling Limits of Soil-Transmitted Helminth Infections in Jiangxi Province, China (1989–2025)"
+type: software
+authors:
+  - family-names: Chen
+    given-names: Zhe
+    affiliation: "Jiangxi Provincial Institute of Parasitic Diseases, Nanchang 330046, China"
+  - family-names: Liu
+    given-names: Qiang
+    affiliation: "Jiangxi Provincial Institute of Parasitic Diseases, Nanchang 330046, China"
+  - family-names: Lan
+    given-names: Wei-ming
+    affiliation: "Jiangxi Provincial Institute of Parasitic Diseases, Nanchang 330046, China"
+  - family-names: Qiu
+    given-names: Ting-ting
+    affiliation: "Jiangxi Provincial Institute of Parasitic Diseases, Nanchang 330046, China"
+  - family-names: Ding
+    given-names: Sheng
+    affiliation: "Jiangxi Provincial Institute of Parasitic Diseases, Nanchang 330046, China"
+  - family-names: Ge
+    given-names: Jun
+    affiliation: "Jiangxi Provincial Institute of Parasitic Diseases, Nanchang 330046, China"
+license: MIT
+keywords:
+  - soil-transmitted helminths
+  - One Health
+  - spatial scan statistics
+  - geographically and temporally weighted regression
+  - spatial cross-validation
+  - environmental-exposure decoupling
