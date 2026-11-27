@@ -21,6 +21,8 @@ authors:
   - family-names: Ge
     given-names: Jun
     affiliation: "Jiangxi Provincial Institute of Parasitic Diseases, Nanchang 330046, China"
+    orcid: "https://orcid.org/0000-0003-3940-7644"
+repository-code: "https://github.com/bjchenzhe/jiangxi-sth-spatiotemporal-methods"
 license: MIT
 keywords:
   - soil-transmitted helminths

@@ -5,7 +5,7 @@
 Methodological reference code supporting the manuscript submitted to ***Science in One Health***:
 
 > **Spatiotemporal evolution, residual hotspots, and environmental-modeling limits of soil-transmitted helminth infections in Jiangxi Province, China (1989–2025): implications for One Health surveillance**  
-> Zhe Chen, Qiang Liu, Wei-ming Lan, Ting-ting Qiu, Sheng Ding, Jun Ge\*  
+> Zhe Chen†, Qiang Liu†, Wei-ming Lan, Ting-ting Qiu, Sheng Ding, Jun Ge\* (`†` Equal contribution; `\*` Corresponding author)  
 > *Jiangxi Provincial Institute of Parasitic Diseases, Nanchang 330046, China*
 
 ---
